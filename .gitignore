@@ -1,0 +1,17 @@
+node_modules
+dist
+build
+.next
+out
+.cache
+.parcel-cache
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vercel
+.pio
+.venv
+__pycache__
+*.log
